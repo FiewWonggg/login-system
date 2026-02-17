@@ -1,0 +1,11 @@
+{
+  "name": "sneaker-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix sneaker-api\" \"npm run dev --prefix sneaker-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
